@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nome do Influenciador | Divulgação que vira venda — Maceió/AL</title>
+<meta name="description" content="Divulgação de empresas em Alagoas através de Reels, Stories e collabs com alcance real. Transforme visualizações em clientes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B0710;
+  --bg-alt:#150A1C;
+  --surface:#1D1024;
+  --surface-2:#241330;
+  --pink:#FF2E93;
+  --pink-soft:#FF7AC0;
+  --purple:#7B2FF7;
+  --purple-deep:#4A1BA8;
+  --yellow:#FFD60A;
+  --text:#F7F2FA;
+  --text-muted:#B9A6C7;
+  --border:rgba(255,255,255,0.09);
+  --grad-main:linear-gradient(135deg,var(--pink) 0%,var(--purple) 100%);
+  --grad-soft:linear-gradient(135deg,rgba(255,46,147,.18),rgba(123,47,247,.18));
+  --radius:20px;
+  --maxw:1180px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;scrollbar-color:var(--pink) var(--bg-alt);scrollbar-width:thin;}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;} *{animation-duration:.001ms!important;transition-duration:.001ms!important;}}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Inter',sans-serif;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+/* custom scrollbar — mesma cor do botão "Quero contratar" */
+::-webkit-scrollbar{width:12px;}
+::-webkit-scrollbar-track{background:var(--bg-alt);}
+::-webkit-scrollbar-thumb{background:var(--grad-main);border-radius:10px;border:2px solid var(--bg-alt);}
+::-webkit-scrollbar-thumb:hover{background:var(--pink);}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+.eyebrow{
+  font-family:'Space Mono',monospace;
+  font-size:12px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--pink-soft);
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:14px;
+}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--grad-main);display:inline-block;}
+h1,h2,h3,h4{font-family:'Unbounded',sans-serif;line-height:1.12;letter-spacing:-.01em;}
+.section{padding:110px 24px;position:relative;}
+.section-inner{max-width:var(--maxw);margin:0 auto;}
+.section-head{max-width:640px;margin-bottom:56px;}
+.section-head h2{font-size:clamp(28px,4vw,44px);font-weight:800;}
+.section-head p{color:var(--text-muted);margin-top:14px;font-size:17px;}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:'Inter',sans-serif;font-weight:700;font-size:15px;
+  padding:16px 30px;border-radius:100px;border:none;cursor:pointer;
+  transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s;
+}
+.btn-primary{background:var(--grad-main);color:#fff;box-shadow:0 10px 30px -8px rgba(255,46,147,.55);}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 38px -8px rgba(255,46,147,.7);}
+.btn-ghost{background:transparent;border:1.5px solid var(--border);color:var(--text);}
+.btn-ghost:hover{border-color:var(--pink-soft);background:rgba(255,46,147,.08);}
+.btn-yellow{background:var(--yellow);color:#1a1200;box-shadow:0 10px 26px -8px rgba(255,214,10,.5);}
+.btn-yellow:hover{transform:translateY(-3px);}
+
+/* ---------- NAV ---------- */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding:16px 20px;
+  backdrop-filter:blur(14px);
+  background:rgba(11,7,16,.65);
+  border-bottom:1px solid var(--border);
+}
+.nav-inner{max-width:1500px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.logo{font-family:'Unbounded';font-weight:800;font-size:19px;letter-spacing:-.02em;flex-shrink:0;}
+.logo span{background:var(--grad-main);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.nav-links{display:flex;gap:20px;font-size:15px;font-weight:600;flex:1;justify-content:center;flex-wrap:nowrap;}
+.nav-links a{opacity:.85;transition:all .3s;white-space:nowrap;}
+.nav-links a:hover{opacity:1;color:var(--pink-soft);}
+.nav-links a.active{
+  color:var(--pink);
+  opacity:1;
+  border-bottom:2px solid var(--pink);
+  padding-bottom:2px;
+}
+.nav-cta{display:flex;align-items:center;gap:14px;flex-shrink:0;}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:6px;}
+.burger span{width:22px;height:2px;background:var(--text);display:block;}
+@media (max-width:1080px){
+  .nav-links{display:none;}
+  .burger{display:flex;}
+}
+
+/* mobile menu */
+#mobile-menu{
+  position:fixed;inset:0;background:var(--bg);z-index:99;
+  display:none;flex-direction:column;align-items:center;justify-content:center;gap:22px;
+  overflow-y:auto;padding:80px 24px;
+}
+#mobile-menu.open{display:flex;}
+#mobile-menu a{font-family:'Unbounded';font-size:20px;font-weight:700;}
+#mobile-menu .close-x{position:absolute;top:22px;right:24px;background:none;border:none;color:var(--text);font-size:28px;cursor:pointer;}
+
+/* ---------- WHATSAPP FLOAT ---------- */
+.wa-float{
+  position:fixed;bottom:22px;right:22px;z-index:90;
+  width:62px;height:62px;border-radius:50%;
+  background:var(--grad-main);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 10px 30px -6px rgba(255,46,147,.6);
+  animation:pulse 2.4s ease-in-out infinite;
+  transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s;
+}
+.wa-float:hover{transform:scale(1.12);box-shadow:0 16px 44px -4px rgba(255,46,147,.9);}
+@keyframes pulse{0%,100%{box-shadow:0 10px 30px -6px rgba(255,46,147,.6);}50%{box-shadow:0 10px 44px -4px rgba(255,46,147,.9);}}
+.wa-float svg{width:28px;height:28px;fill:#fff;}
+
+/* ---------- HERO ---------- */
+.hero{
+  min-height:100vh;
+  display:flex;align-items:center;
+  padding:150px 24px 90px;
+  position:relative;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(123,47,247,.35), transparent 45%),
+    radial-gradient(circle at 88% 76%, rgba(255,46,147,.32), transparent 45%),
+    var(--bg);
+}
+.hero-inner{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;}
+.hero h1{font-size:clamp(34px,5.2vw,64px);font-weight:900;}
+.hero h1 .grad{background:var(--grad-main);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero p.lead{margin-top:22px;font-size:19px;color:var(--text-muted);max-width:480px;}
+.hero-actions{margin-top:36px;display:flex;gap:16px;flex-wrap:wrap;}
+.hero-photo{position:relative;display:flex;align-items:center;justify-content:center;}
+.hero-photo-ring{
+  width:100%;aspect-ratio:1/1.15;border-radius:32px;
+  background:var(--grad-main);padding:5px;
+  box-shadow:0 30px 70px -20px rgba(255,46,147,.5);
+}
+.hero-photo-inner{
+  width:100%;height:100%;border-radius:28px;
+  background:linear-gradient(160deg,var(--surface-2),var(--bg-alt));
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;
+  color:var(--text-muted);text-align:center;padding:20px;
+}
+.hero-photo-inner .ph-icon{width:54px;height:54px;opacity:.5;}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-18px;
+  background:var(--bg-alt);border:1px solid var(--border);
+  border-radius:16px;padding:14px 18px;
+  display:flex;align-items:center;gap:10px;
+  font-family:'Space Mono';font-size:13px;
+  box-shadow:0 20px 40px -18px rgba(0,0,0,.6);
+}
+.hero-badge b{color:var(--yellow);font-size:16px;}
+@media (max-width:880px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-photo{order:-1;max-width:280px;margin:0 auto 20px;}
+}
+
+/* ---------- SOBRE ---------- */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center;}
+.about-photo{
+  aspect-ratio:4/5;border-radius:var(--radius);
+  background:linear-gradient(160deg,var(--surface),var(--surface-2));
+  border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;color:var(--text-muted);
+  font-family:'Space Mono';font-size:13px;text-align:center;padding:20px;
+}
+.about-copy p{color:var(--text-muted);margin-bottom:16px;font-size:16px;}
+.about-partners{margin-top:32px;}
+.about-partners .eyebrow{margin-bottom:14px;}
+.about-partners h4{font-size:16px;margin-bottom:14px;color:var(--text);}
+.about-tags{display:flex;flex-wrap:wrap;gap:10px;}
+.about-tags span{
+  border:1px solid var(--border);padding:10px 18px;border-radius:100px;
+  font-size:13px;font-family:'Inter';color:var(--pink-soft);
+  background:rgba(255,46,147,.06);
+  transition:all .3s;
+  cursor:default;
+}
+.about-tags span:hover{border-color:var(--pink);background:rgba(255,46,147,.12);}
+@media (max-width:880px){.about-grid{grid-template-columns:1fr;}}
+
+/* ---------- STATS (story rings) ---------- */
+.stats-wrap{
+  background:var(--bg-alt);border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+}
+.stats-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;}
+.stat-ring{
+  padding:5px;border-radius:50%;background:var(--grad-main);
+  width:104px;height:104px;margin:0 auto 16px;
+  display:flex;align-items:center;justify-content:center;
+  transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s;
+}
+.stat-ring-inner{
+  width:100%;height:100%;border-radius:50%;background:var(--bg-alt);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Unbounded';font-weight:800;font-size:15px;color:var(--yellow);
+  flex-direction:column;
+}
+.stat-item{text-align:center;}
+.stat-item:hover .stat-ring{transform:scale(1.1);box-shadow:0 16px 38px -8px rgba(255,46,147,.7);}
+.stat-num{font-family:'Space Mono';font-weight:700;font-size:15px;}
+.stat-label{margin-top:12px;font-size:13px;color:var(--text-muted);}
+@media (max-width:920px){.stats-grid{grid-template-columns:repeat(3,1fr);row-gap:36px;}}
+@media (max-width:520px){.stats-grid{grid-template-columns:repeat(2,1fr);}}
+
+/* ---------- VIDEOS ---------- */
+.video-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+.video-card{
+  border-radius:16px;overflow:hidden;background:var(--surface);
+  border:1px solid var(--border);
+  transition:transform .3s;
+}
+.video-card:hover{transform:translateY(-6px);}
+.video-thumb{
+  aspect-ratio:9/16;background:linear-gradient(160deg,var(--purple-deep),var(--pink));
+  display:flex;align-items:center;justify-content:center;position:relative;
+}
+.play-btn{
+  width:52px;height:52px;border-radius:50%;background:rgba(0,0,0,.35);
+  border:2px solid #fff;display:flex;align-items:center;justify-content:center;
+}
+.play-btn::after{content:"";border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff;margin-left:3px;}
+.video-meta{padding:14px 16px;font-family:'Space Mono';font-size:12px;color:var(--text-muted);display:flex;justify-content:space-between;}
+.video-comments{padding:0 16px 14px;border-top:1px solid var(--border);}
+.comment-item{padding:8px 0;font-size:12px;display:flex;gap:8px;}
+.comment-avatar{width:20px;height:20px;border-radius:50%;background:var(--grad-main);flex-shrink:0;}
+.comment-text{color:var(--text-muted);}
+.comment-text b{color:var(--text);font-weight:600;margin-right:4px;}
+@media (max-width:920px){.video-grid{grid-template-columns:repeat(2,1fr);}}
+
+/* ---------- GALLERY ---------- */
+.gallery-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
+}
+.g-item{
+  aspect-ratio:1/1;
+  border-radius:14px;background:linear-gradient(155deg,var(--surface-2),var(--bg-alt));
+  border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--text-muted);font-family:'Space Mono';font-size:12px;text-align:center;padding:10px;
+}
+@media (max-width:760px){
+  .gallery-grid{grid-template-columns:repeat(2,1fr);}
+}
+
+/* ---------- SERVICES ---------- */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.service-card{
+  padding:30px 26px;border-radius:var(--radius);
+  background:var(--surface);border:1px solid var(--border);
+  transition:border-color .25s,transform .25s;
+}
+.service-card:hover{border-color:var(--pink);transform:translateY(-4px);}
+.service-icon{
+  width:44px;height:44px;border-radius:12px;background:var(--grad-soft);
+  display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+  font-family:'Unbounded';color:var(--pink-soft);font-weight:700;
+}
+.service-card h3{font-size:18px;margin-bottom:8px;}
+.service-card p{color:var(--text-muted);font-size:14.5px;}
+@media (max-width:880px){.services-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:560px){.services-grid{grid-template-columns:1fr;}}
+
+/* ---------- DIFERENCIAIS ---------- */
+.diff-list{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+.diff-item{
+  display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:14px;
+  background:var(--bg-alt);border:1px solid var(--border);
+}
+.diff-check{
+  width:26px;height:26px;min-width:26px;border-radius:50%;background:var(--grad-main);
+  display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:700;
+}
+.diff-item p{font-size:14.5px;color:var(--text-muted);}
+.diff-item b{color:var(--text);display:block;margin-bottom:2px;font-size:15px;}
+@media (max-width:700px){.diff-list{grid-template-columns:1fr;}}
+
+/* ---------- PACOTES ---------- */
+.pricing-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;align-items:stretch;}
+.price-card{
+  border-radius:24px;padding:38px 32px;position:relative;overflow:hidden;
+  background:var(--surface);border:1.5px solid var(--border);
+  display:flex;flex-direction:column;
+  transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,border-color .3s;
+}
+.price-card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 25px 55px -15px rgba(255,46,147,.55);border-color:var(--pink);}
+.price-card h3{font-size:14px;font-family:'Space Mono';color:var(--text-muted);text-transform:uppercase;letter-spacing:.08em;}
+.price-value{font-family:'Unbounded';font-size:44px;font-weight:900;margin:12px 0 24px;}
+.price-value span{font-size:16px;color:var(--text-muted);font-family:'Inter';font-weight:500;}
+.price-card ul{margin-bottom:24px;flex:1;}
+.price-card li{
+  display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--border);
+  font-size:14.5px;color:var(--text-muted);
+}
+.price-card li:first-child{border-top:none;}
+.price-guarantee{
+  background:var(--bg-alt);border-radius:12px;padding:14px 16px;margin-bottom:24px;
+  font-size:13px;font-family:'Space Mono';color:var(--pink-soft);
+}
+.price-tag{
+  position:absolute;top:22px;right:22px;background:var(--grad-main);color:#fff;
+  font-family:'Space Mono';font-size:11px;font-weight:700;padding:6px 12px;border-radius:100px;
+  display:none;
+}
+.price-card.featured .price-tag{display:block;}
+@media (max-width:800px){.pricing-grid{grid-template-columns:1fr;}}
+
+/* ---------- BEFORE/AFTER ---------- */
+.ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.ba-card{border-radius:18px;overflow:hidden;border:1px solid var(--border);}
+.ba-img{
+  aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;
+  font-family:'Space Mono';font-size:12px;color:var(--text-muted);text-align:center;padding:16px;
+}
+.ba-before{background:linear-gradient(160deg,#241330,#150a1c);}
+.ba-after{background:linear-gradient(160deg,var(--purple-deep),var(--pink));}
+.ba-label{
+  padding:14px 18px;font-family:'Unbounded';font-weight:700;font-size:14px;
+  background:var(--surface);
+}
+@media (max-width:700px){.ba-grid{grid-template-columns:1fr;}}
+
+/* ---------- TESTIMONIALS ---------- */
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.test-card{
+  padding:28px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--border);
+  transition:border-color .25s,transform .25s;
+  cursor:default;
+}
+.test-card:hover{border-color:var(--pink);transform:translateY(-4px);}
+.test-stars{color:var(--yellow);font-size:14px;margin-bottom:14px;letter-spacing:2px;}
+.test-card p{font-size:14.5px;color:var(--text-muted);margin-bottom:20px;}
+.test-person{display:flex;align-items:center;gap:12px;}
+.test-avatar{
+  width:42px;height:42px;border-radius:50%;background:var(--grad-main);
+  display:flex;align-items:center;justify-content:center;font-family:'Unbounded';font-size:14px;font-weight:700;
+}
+.test-person b{display:block;font-size:14px;}
+.test-person span{font-size:12.5px;color:var(--text-muted);}
+@media (max-width:880px){.test-grid{grid-template-columns:1fr;}}
+
+/* ---------- BRANDS ---------- */
+.brand-strip{
+  display:flex;flex-wrap:wrap;gap:16px;justify-content:center;
+}
+.brand-chip{
+  padding:16px 30px;border:1px solid var(--border);border-radius:14px;
+  font-family:'Space Mono';font-size:13px;color:var(--text-muted);background:var(--bg-alt);
+}
+
+/* ---------- BASTIDORES ---------- */
+.backstage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.backstage-card{
+  aspect-ratio:16/10;border-radius:16px;position:relative;overflow:hidden;
+  background:linear-gradient(160deg,var(--surface-2),var(--purple-deep));
+  display:flex;align-items:center;justify-content:center;
+}
+@media (max-width:880px){.backstage-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:560px){.backstage-grid{grid-template-columns:1fr;}}
+
+/* ---------- MAPA ---------- */
+.map-wrap{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);
+}
+.map-visual{
+  background:linear-gradient(160deg,var(--surface-2),var(--bg-alt));
+  display:flex;align-items:center;justify-content:center;min-height:320px;
+  font-family:'Space Mono';font-size:13px;color:var(--text-muted);
+}
+.map-info{padding:44px;background:var(--surface);display:flex;flex-direction:column;justify-content:center;}
+.map-info h3{font-size:24px;margin-bottom:10px;}
+.map-info p{color:var(--text-muted);margin-bottom:22px;}
+@media (max-width:800px){.map-wrap{grid-template-columns:1fr;}}
+
+/* ---------- CONTATO ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;}
+.contact-list a{
+  display:flex;align-items:center;gap:14px;padding:16px 14px;border-bottom:1px solid var(--border);
+  border-radius:12px;
+  transition:border-color .25s,transform .25s,background .25s;
+  cursor:pointer;
+}
+.contact-list a:hover{border-color:var(--pink);transform:translateY(-4px);background:rgba(255,46,147,.06);}
+.c-icon{width:40px;height:40px;border-radius:10px;background:var(--grad-soft);display:flex;align-items:center;justify-content:center;color:var(--pink-soft);font-weight:700;font-size:18px;flex-shrink:0;}
+.form-box{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:32px;
+  height:100%;display:flex;flex-direction:column;justify-content:space-between;
+}
+.form-fields input, .form-fields select{
+  width:100%;background:var(--bg-alt);border:1px solid var(--border);border-radius:10px;
+  padding:13px 14px;color:var(--text);font-family:'Inter';font-size:14px;margin-bottom:14px;
+}
+.form-fields label{font-size:12.5px;color:var(--text-muted);font-family:'Space Mono';display:block;margin-bottom:6px;}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr;}}
+
+/* ---------- FAQ ---------- */
+.faq-item{border-bottom:1px solid var(--border);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;color:var(--text);
+  padding:22px 0;display:flex;justify-content:space-between;align-items:center;cursor:pointer;
+  font-family:'Unbounded';font-weight:600;font-size:16px;
+}
+.faq-q .plus{transition:transform .3s;font-size:20px;color:var(--pink-soft);}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{padding-bottom:20px;color:var(--text-muted);font-size:14.5px;max-width:640px;}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.show{opacity:1;transform:translateY(0);}
+
+/* ---------- FOOTER ---------- */
+footer{
+  padding:60px 24px 30px;border-top:1px solid var(--border);background:var(--bg-alt);
+}
+.footer-inner{max-width:var(--maxw);margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;align-items:center;}
+.footer-inner p{color:var(--text-muted);font-size:13px;}
+
+@media (max-width:920px){
+  .video-grid,.services-grid,.test-grid,.backstage-grid{grid-template-columns:repeat(2,1fr);}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header>
+  <div class="nav-inner">
+    <a href="#top" class="logo">nome<span>.influencer</span></a>
+    <nav class="nav-links">
+      <a href="#sobre" data-section="sobre">Sobre</a>
+      <a href="#numeros" data-section="numeros">Números e Resultados</a>
+      <a href="#videos" data-section="videos">Vídeos</a>
+      <a href="#galeria" data-section="galeria">Galeria</a>
+      <a href="#antes-depois" data-section="antes-depois">Antes e Depois</a>
+      <a href="#servicos" data-section="servicos">Serviços</a>
+      <a href="#pacotes" data-section="pacotes">Pacotes</a>
+      <a href="#depoimentos" data-section="depoimentos">Depoimentos</a>
+      <a href="#mapa" data-section="mapa">Localização</a>
+      <a href="#contato" data-section="contato">Contato</a>
+      <a href="#faq" data-section="faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contato" class="btn btn-primary" style="padding:12px 22px;font-size:13.5px;">Orçamento</a>
+      <button class="burger" id="burgerBtn" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div id="mobile-menu">
+  <button class="close-x" id="closeMenu">✕</button>
+  <a href="#sobre">Sobre</a>
+  <a href="#numeros">Números e Resultados</a>
+  <a href="#videos">Vídeos</a>
+  <a href="#galeria">Galeria</a>
+  <a href="#antes-depois">Antes e Depois</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#pacotes">Pacotes</a>
+  <a href="#depoimentos">Depoimentos</a>
+  <a href="#mapa">Localização</a>
+  <a href="#contato">Contato</a>
+  <a href="#faq">FAQ</a>
+</div>
+
+<!-- ================= WHATSAPP FLOAT ================= -->
+<a class="wa-float" href="https://wa.me/5582900000000" target="_blank" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.87.5 3.62 1.4 5.13L2 22l5.1-1.5a9.87 9.87 0 0 0 4.94 1.32h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.83 14.05c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.13.11-1.82-.12-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.8-4.16-4.94-4.35-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2 .9 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.61 2 1.11.99 2.04 1.3 2.34 1.44.29.15.46.13.63-.08.17-.2.72-.84.91-1.13.19-.29.38-.24.63-.14.26.1 1.64.77 1.92.91.29.14.48.22.55.34.07.13.07.72-.17 1.4z"/></svg>
+</a>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">Influenciador digital · Maceió / AL</div>
+      <h1>Sua empresa precisa aparecer para <span class="grad">milhares de pessoas</span> todos os dias.</h1>
+      <p class="lead">Eu transformo visualizações em clientes. Divulgação estratégica com Reels, Stories e collabs para negócios de Alagoas que querem vender mais.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/5582900000000" class="btn btn-primary" target="_blank">Solicitar orçamento pelo WhatsApp</a>
+        <a href="#numeros" class="btn btn-ghost">Ver resultados</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="hero-photo-ring">
+        <div class="hero-photo-inner">
+          <span>[ Foto profissional em destaque ]</span>
+          <small>troque por sua imagem em alta resolução</small>
+        </div>
+      </div>
+      <div class="hero-badge">📈 <span><b>+00 mil</b><br>alcance mensal</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOBRE ================= -->
+<section class="section" id="sobre">
+  <div class="section-inner about-grid reveal">
+    <div class="about-photo">[ Foto — sobre mim ]</div>
+    <div class="about-copy">
+      <div class="eyebrow">Sobre mim</div>
+      <h2 style="font-size:clamp(26px,3.4vw,38px);margin-bottom:20px;">Quem sou e por que empresas confiam no meu trabalho</h2>
+      <p>[Escreva aqui sua história: quem você é, como começou nas redes sociais e o que te trouxe até o trabalho de divulgação digital.]</p>
+      <p>[Conte sua trajetória como influenciador — os marcos, os aprendizados e como seu conteúdo cresceu em Maceió e no restante de Alagoas.]</p>
+      <p>[Fale sobre sua missão: ajudar empresas locais a vender mais através das redes sociais, com exemplos de parceiros que já divulgaram com você.]</p>
+      
+      <div class="about-partners">
+        <h4>Empresas que já divulgaram comigo</h4>
+        <div class="about-tags">
+          <span>Empresa 01</span>
+          <span>Empresa 02</span>
+          <span>Empresa 03</span>
+          <span>Empresa 04</span>
+          <span>Empresa 05</span>
+          <span>Empresa 06</span>
+          <span>Empresa 07</span>
+          <span>Empresa 08</span>
+          <span>Empresa 09</span>
+          <span>Empresa 10</span>
+          <span>Empresa 11</span>
+          <span>Empresa 12</span>
+          <span>Empresa 13</span>
+          <span>Empresa 14</span>
+          <span>Empresa 15</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NÚMEROS ================= -->
+<div class="stats-wrap">
+<section class="section" id="numeros" style="padding:90px 24px;">
+  <div class="section-inner reveal">
+    <div class="section-head" style="margin:0 auto 50px;text-align:center;">
+      <div class="eyebrow" style="justify-content:center;">Números e resultados</div>
+      <h2>Alcance real, mensurável e crescente</h2>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-item"><div class="stat-ring"><div class="stat-ring-inner"><span class="counter" data-target="0">0</span>k</div></div><div class="stat-label">Seguidores</div></div>
+      <div class="stat-item"><div class="stat-ring"><div class="stat-ring-inner"><span class="counter" data-target="0">0</span>k</div></div><div class="stat-label">Alcance mensal</div></div>
+      <div class="stat-item"><div class="stat-ring"><div class="stat-ring-inner"><span class="counter" data-target="0">0</span>k</div></div><div class="stat-label">Views nos Reels</div></div>
+      <div class="stat-item"><div class="stat-ring"><div class="stat-ring-inner"><span class="counter" data-target="0">0</span>k</div></div><div class="stat-label">Alcance nos Stories</div></div>
+      <div class="stat-item"><div class="stat-ring"><div class="stat-ring-inner"><span class="counter" data-target="0">0</span></div></div><div class="stat-label">Empresas atendidas</div></div>
+      <div class="stat-item"><div class="stat-ring"><div class="stat-ring-inner"><span class="counter" data-target="0">0</span></div></div><div class="stat-label">Anos de experiência</div></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ================= VÍDEOS ================= -->
+<section class="section" id="videos">
+  <div class="section-inner reveal">
+    <div class="section-head">
+      <div class="eyebrow">Vídeos de maior sucesso</div>
+      <h2>Conteúdo que viralizou de verdade</h2>
+      <p>Uma seleção dos Reels com mais alcance e engajamento.</p>
+    </div>
+    <div class="video-grid">
+      <div class="video-card">
+        <div class="video-thumb"><div class="play-btn"></div></div>
+        <div class="video-meta"><span>👁 000 mil</span><span>❤ 00 mil</span></div>
+        <div class="video-comments">
+          <div class="comment-item"><div class="comment-avatar"></div><div class="comment-text"><b>Usuario1:</b> Que incrível!</div></div>
+          <div class="comment-item"><div class="comment-avatar"></div><div class="comment-text"><b>Usuario2:</b> Adorei demais</div></div>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-thumb"><div class="play-btn"></div></div>
+        <div class="video-meta"><span>👁 000 mil</span><span>❤ 00 mil</span></div>
+        <div class="video-comments">
+          <div class="comment-item"><div class="comment-avatar"></div><div class="comment-text"><b>Usuario1:</b> Perfeito!</div></div>
+          <div class="comment-item"><div class="comment-avatar"></div><div class="comment-text"><b>Usuario2:</b> Muito bom</div></div>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-thumb"><div class="play-btn"></div></div>
+        <div class="video-meta"><span>👁 000 mil</span><span>❤ 00 mil</span></div>
+        <div class="video-comments">
+          <div class="comment-item"><div class="comment-avatar"></div><div class="comment-text"><b>Usuario1:</b> Topzera!</div></div>
+          <div class="comment-item"><div class="comment-avatar"></div><div class="comment-text"><b>Usuario2:</b> Sensacional</div></div>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-thumb"><div class="play-btn"></div></div>
+        <div class="video-meta"><span>👁 000 mil</span><span>❤ 00 mil</span></div>
+        <div class="video-comments">
+          <div class="comment-item"><div class="comment-avatar"></div><div class="comment-text"><b>Usuario1:</b> Maravilhoso</div></div>
+          <div class="comment-item"><div class="comment-avatar"></div><div class="comment-text"><b>Usuario2:</b> Show!</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALERIA ================= -->
+<section class="section" id="galeria" style="background:var(--bg-alt);">
+  <div class="section-inner reveal">
+    <div class="section-head">
+      <div class="eyebrow">Galeria profissional</div>
+      <h2>Bastidores do trabalho</h2>
+      <p>Trabalhando, gravando Reels, visitando lojas, apresentando produtos, fazendo locução e participando de eventos.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="g-item">Gravando Reels</div>
+      <div class="g-item">Visitando loja parceira</div>
+      <div class="g-item">Locução comercial</div>
+      <div class="g-item">Evento / cobertura</div>
+      <div class="g-item">Apresentando produto</div>
+      <div class="g-item">Bastidores de gravação</div>
+      <div class="g-item">Trabalhando</div>
+      <div class="g-item">Outro registro</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVIÇOS ================= -->
+<section class="section" id="servicos">
+  <div class="section-inner reveal">
+    <div class="section-head">
+      <div class="eyebrow">Serviços</div>
+      <h2>Tudo que posso fazer pela sua marca</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card"><div class="service-icon">01</div><h3>Divulgação para empresas</h3><p>Campanhas de divulgação sob medida para o seu negócio.</p></div>
+      <div class="service-card"><div class="service-icon">02</div><h3>Reels profissionais</h3><p>Vídeos criados para viralizar e gerar reconhecimento de marca.</p></div>
+      <div class="service-card"><div class="service-icon">03</div><h3>Stories</h3><p>Presença diária com chamadas diretas para o seu WhatsApp ou loja.</p></div>
+      <div class="service-card"><div class="service-icon">04</div><h3>Collab</h3><p>Publicações conjuntas que somam o alcance dos dois perfis.</p></div>
+      <div class="service-card"><div class="service-icon">05</div><h3>Cobertura de eventos</h3><p>Registro completo de inaugurações, lançamentos e ações locais.</p></div>
+      <div class="service-card"><div class="service-icon">06</div><h3>Locução comercial</h3><p>Narração profissional para vídeos institucionais e comerciais.</p></div>
+      <div class="service-card"><div class="service-icon">07</div><h3>Inaugurações</h3><p>Divulgação de abertura com foco em movimento no primeiro dia.</p></div>
+      <div class="service-card"><div class="service-icon">08</div><h3>Marketing para redes sociais</h3><p>Estratégia de conteúdo pensada para conversão, não só curtidas.</p></div>
+      <div class="service-card"><div class="service-icon">09</div><h3>Consultoria de divulgação</h3><p>Orientação para empresas que querem crescer nas redes por conta própria.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DIFERENCIAIS ================= -->
+<section class="section" id="diferenciais" style="background:var(--bg-alt);">
+  <div class="section-inner reveal">
+    <div class="section-head">
+      <div class="eyebrow">Diferenciais</div>
+      <h2>Por que contratar meu trabalho</h2>
+    </div>
+    <div class="diff-list">
+      <div class="diff-item"><div class="diff-check">✓</div><p><b>Conteúdo profissional</b>Produção cuidada do roteiro à edição final.</p></div>
+      <div class="diff-item"><div class="diff-check">✓</div><p><b>Atendimento rápido</b>Resposta ágil do orçamento à entrega.</p></div>
+      <div class="diff-item"><div class="diff-check">✓</div><p><b>Grande alcance</b>Audiência real e engajada em Alagoas.</p></div>
+      <div class="diff-item"><div class="diff-check">✓</div><p><b>Marketing estratégico</b>Cada publicação pensada para gerar resultado.</p></div>
+      <div class="diff-item"><div class="diff-check">✓</div><p><b>Alta credibilidade</b>Reputação construída com entregas consistentes.</p></div>
+      <div class="diff-item"><div class="diff-check">✓</div><p><b>Resultados comprovados</b>Histórico de campanhas com retorno real.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PACOTES ================= -->
+<section class="section" id="pacotes">
+  <div class="section-inner reveal">
+    <div class="section-head" style="margin:0 auto 50px;text-align:center;">
+      <div class="eyebrow" style="justify-content:center;">Pacotes</div>
+      <h2>Escolha o formato ideal para sua marca</h2>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>Pacote 1</h3>
+        <div class="price-value">R$ 500</div>
+        <ul>
+          <li>1 Reels profissional</li>
+          <li>5 Stories</li>
+        </ul>
+        <div class="price-guarantee">Estimativa de alcance: 40 mil a 60 mil visualizações</div>
+        <a href="https://wa.me/5582900000000" class="btn btn-primary" style="width:100%;justify-content:center;" target="_blank">Quero contratar</a>
+      </div>
+      <div class="price-card featured">
+        <div class="price-tag">Mais alcance</div>
+        <h3>Pacote 2</h3>
+        <div class="price-value">R$ 1.000</div>
+        <ul>
+          <li>Reels profissional</li>
+          <li>Stories</li>
+          <li>Maior alcance de distribuição</li>
+        </ul>
+        <div class="price-guarantee">Estimativa de alcance: 100 mil a 120 mil visualizações</div>
+        <a href="https://wa.me/5582900000000" class="btn btn-primary" style="width:100%;justify-content:center;" target="_blank">Quero contratar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DEPOIMENTOS ================= -->
+<section class="section" id="depoimentos">
+  <div class="section-inner reveal">
+    <div class="section-head">
+      <div class="eyebrow">Depoimentos</div>
+      <h2>O que dizem os parceiros</h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card">
+        <div class="test-stars">★★★★★</div>
+        <p>"[Espaço para o comentário do cliente sobre os resultados obtidos com a divulgação.]"</p>
+        <div class="test-person"><div class="test-avatar">CL</div><div><b>Nome do cliente</b><span>Empresa parceira</span></div></div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars">★★★★★</div>
+        <p>"[Espaço para o comentário do cliente sobre os resultados obtidos com a divulgação.]"</p>
+        <div class="test-person"><div class="test-avatar">CL</div><div><b>Nome do cliente</b><span>Empresa parceira</span></div></div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars">★★★★★</div>
+        <p>"[Espaço para o comentário do cliente sobre os resultados obtidos com a divulgação.]"</p>
+        <div class="test-person"><div class="test-avatar">CL</div><div><b>Nome do cliente</b><span>Empresa parceira</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ANTES E DEPOIS ================= -->
+<section class="section" id="antes-depois" style="background:var(--bg-alt);">
+  <div class="section-inner reveal">
+    <div class="section-head">
+      <div class="eyebrow">Antes e depois</div>
+      <h2>Resultados reais de quem divulgou comigo</h2>
+    </div>
+    <div class="ba-grid">
+      <div class="ba-card">
+        <div class="ba-img ba-before">[ Print / foto — antes da divulgação ]</div>
+        <div class="ba-label">Antes da divulgação</div>
+      </div>
+      <div class="ba-card">
+        <div class="ba-img ba-after">[ Print / foto — depois da divulgação ]</div>
+        <div class="ba-label">Depois da divulgação</div>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--text-muted);font-size:14px;margin-top:22px;">Aumento real de movimento na loja, mensagens recebidas e vendas registradas.</p>
+  </div>
+</section>
+
+<!-- ================= MAPA ================= -->
+<section class="section" id="mapa" style="background:var(--bg-alt);">
+  <div class="section-inner reveal">
+    <div class="map-wrap">
+      <div class="map-info">
+        <div class="eyebrow">Localização</div>
+        <h3>Atendimento em Maceió e em toda Alagoas</h3>
+        <p>Disponível para gravações presenciais, cobertura de eventos e visitas comerciais na região.</p>
+        <a href="https://maps.google.com" target="_blank" class="btn btn-ghost" style="width:fit-content;">Abrir no Google Maps</a>
+      </div>
+      <div class="map-visual">[ Mapa incorporado — Google Maps ]</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTATO ================= -->
+<section class="section" id="contato">
+  <div class="section-inner contact-grid reveal">
+    <div>
+      <div class="eyebrow">Contato</div>
+      <h2 style="font-size:clamp(26px,3.4vw,38px);margin-bottom:24px;">Vamos divulgar sua empresa</h2>
+      <div class="contact-list">
+        <a href="https://wa.me/5582900000000" target="_blank"><div class="c-icon">💬</div> WhatsApp — (82) 90000-0000</a>
+        <a href="https://instagram.com" target="_blank"><div class="c-icon">📷</div> @seuinstagram</a>
+        <a href="mailto:contato@seudominio.com"><div class="c-icon">✉️</div> contato@seudominio.com</a>
+        <a href="https://tiktok.com" target="_blank"><div class="c-icon">🎵</div> TikTok — @seutiktok</a>
+        <a href="https://youtube.com" target="_blank"><div class="c-icon">▶️</div> YouTube — Seu Canal</a>
+        <a href="https://facebook.com" target="_blank"><div class="c-icon">📘</div> Facebook — Sua Página</a>
+      </div>
+    </div>
+    <div class="form-box">
+      <div class="form-fields">
+        <label>Nome</label>
+        <input type="text" placeholder="Seu nome">
+        <label>Empresa</label>
+        <input type="text" placeholder="Nome da empresa">
+        <label>WhatsApp</label>
+        <input type="text" placeholder="(82) 00000-0000">
+        <label>O que você precisa?</label>
+        <select>
+          <option>Pacote 1 — R$ 500</option>
+          <option>Pacote 2 — R$ 1.000</option>
+          <option>Outro / sob medida</option>
+        </select>
+      </div>
+      <a href="https://wa.me/5582900000000" target="_blank" class="btn btn-primary" style="width:100%;justify-content:center;">Solicitar orçamento</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" id="faq" style="background:var(--bg-alt);">
+  <div class="section-inner reveal" style="max-width:760px;">
+    <div class="section-head">
+      <div class="eyebrow">Perguntas frequentes</div>
+      <h2>Tire suas dúvidas</h2>
+    </div>
+    <div id="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">Como funciona a divulgação?<span class="plus">+</span></button>
+        <div class="faq-a"><p>[Explique o passo a passo, do primeiro contato até a publicação do conteúdo.]</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Quanto tempo demora?<span class="plus">+</span></button>
+        <div class="faq-a"><p>[Informe o prazo médio entre a contratação e a entrega do conteúdo publicado.]</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Como é feito o pagamento?<span class="plus">+</span></button>
+        <div class="faq-a"><p>[Descreva as formas de pagamento aceitas e condições, se houver.]</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Como funciona a garantia de alcance?<span class="plus">+</span></button>
+        <div class="faq-a"><p>[Explique como a estimativa de visualizações é calculada e o que acontece se não for atingida.]</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Vocês fazem vídeos na loja?<span class="plus">+</span></button>
+        <div class="faq-a"><p>[Confirme se há atendimento presencial e como agendar uma visita.]</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="footer-inner">
+    <a href="#top" class="logo">nome<span>.influencer</span></a>
+    <p>© 2026 — Todos os direitos reservados. Maceió / Alagoas.</p>
+  </div>
+</footer>
+
+<script>
+// mobile menu
+const burger=document.getElementById('burgerBtn');
+const menu=document.getElementById('mobile-menu');
+const closeMenu=document.getElementById('closeMenu');
+burger.addEventListener('click',()=>menu.classList.add('open'));
+closeMenu.addEventListener('click',()=>menu.classList.remove('open'));
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+
+// active nav link indicator
+function updateActiveNav() {
+  const sections = document.querySelectorAll('.section, .hero');
+  const navLinks = document.querySelectorAll('.nav-links a[data-section]');
+  
+  let current = '';
+  
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop;
+    const sectionHeight = section.clientHeight;
+    if (window.pageYOffset >= sectionTop - 200) {
+      current = section.getAttribute('id');
+    }
+  });
+  
+  navLinks.forEach(link => {
+    link.classList.remove('active');
+    if (link.dataset.section === current) {
+      link.classList.add('active');
+    }
+  });
+}
+
+window.addEventListener('scroll', updateActiveNav);
+
+// reveal on scroll
+const revealEls=document.querySelectorAll('.reveal');
+const io=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target);} });
+},{threshold:0.12});
+revealEls.forEach(el=>io.observe(el));
+
+// FAQ accordion
+document.querySelectorAll('.faq-item').forEach(item=>{
+  const q=item.querySelector('.faq-q');
+  const a=item.querySelector('.faq-a');
+  q.addEventListener('click',()=>{
+    const isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight=null;});
+    if(!isOpen){ item.classList.add('open'); a.style.maxHeight=a.scrollHeight+'px'; }
+  });
+});
+
+// animated counters (placeholder targets — update data-target with real numbers)
+const counters=document.querySelectorAll('.counter');
+const counterIO=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const el=e.target;
+      const target=parseInt(el.dataset.target)||0;
+      let cur=0;
+      const step=Math.max(1,Math.ceil(target/40));
+      const t=setInterval(()=>{
+        cur+=step;
+        if(cur>=target){cur=target;clearInterval(t);}
+        el.textContent=cur;
+      },30);
+      counterIO.unobserve(el);
+    }
+  });
+},{threshold:0.5});
+counters.forEach(c=>counterIO.observe(c));
+</script>
+</body>
+</html>
